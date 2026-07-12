@@ -1,0 +1,84 @@
+# Dezycro CLI — End User License Agreement (DRAFT — attorney review required)
+
+Last updated: [DATE] · Version: [EULA-VERSION]
+
+This End User License Agreement ("Agreement") governs your use of the Dezycro
+command-line software, including its bundled components and updates (the
+"Software"), provided by Dezycro ("we", "us"). By installing or using the
+Software you agree to this Agreement. If you are accepting on behalf of an
+organization, you represent that you have authority to bind it.
+
+## 1. License grant
+
+We grant you a limited, non-exclusive, non-transferable, revocable license to
+install and use the Software solely (a) in connection with a valid Dezycro
+account or subscription, and (b) in accordance with the documentation.
+
+## 2. Restrictions
+
+Except to the extent a restriction is unenforceable under applicable law, you
+may not:
+
+- copy (other than for backup), modify, or create derivative works of the
+  Software;
+- reverse engineer, decompile, disassemble, or otherwise attempt to derive the
+  Software's source code, structure, or underlying methods;
+- redistribute, sell, rent, lease, sublicense, or provide the Software to any
+  third party, or use it to operate a service bureau or competing service;
+- remove or alter any proprietary notices;
+- use the Software to benchmark for publication without identifying the
+  Software version and configuration used.
+
+## 3. Ownership
+
+The Software is licensed, not sold. We and our licensors retain all right,
+title, and interest in the Software, including all intellectual property
+rights. No rights are granted except as expressly stated.
+
+## 4. Telemetry and data
+
+The Software transmits limited, content-free operational metrics to Dezycro
+solely to provide the service and to power your own workspace dashboards, as
+described in the Telemetry Notice accompanying the Software. The Software does
+not transmit your source code, prompts, or file contents. You may inspect
+pending transmissions (`dezycro metrics --upload-dry-run`) and disable
+telemetry (`DZ_METRICS=0`). Data handling is further governed by our Privacy
+Policy: [URL].
+
+## 5. Updates
+
+We may provide updates that modify or remove functionality. This Agreement
+applies to all updates unless accompanied by a revised agreement.
+
+## 6. Termination
+
+This Agreement terminates automatically if you breach it, or when your Dezycro
+account or subscription ends. Upon termination you must cease use and delete
+all copies. Sections 3, 4, 7, 8, and 9 survive termination.
+
+## 7. Disclaimer of warranty
+
+THE SOFTWARE IS PROVIDED "AS IS" WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND
+NON-INFRINGEMENT. YOU ARE RESPONSIBLE FOR REVIEWING OUTPUT PRODUCED BY CODING
+AGENTS OPERATED WITH THE SOFTWARE.
+
+## 8. Limitation of liability
+
+TO THE MAXIMUM EXTENT PERMITTED BY LAW, WE WILL NOT BE LIABLE FOR ANY INDIRECT,
+INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, OR ANY LOSS OF DATA,
+PROFITS, OR BUSINESS, ARISING FROM OR RELATED TO THE SOFTWARE. OUR AGGREGATE
+LIABILITY WILL NOT EXCEED THE AMOUNTS PAID BY YOU FOR THE SERVICE IN THE 12
+MONTHS PRECEDING THE CLAIM.
+
+## 9. General
+
+This Agreement is governed by the laws of [JURISDICTION], excluding conflict of
+law rules. If any provision is unenforceable, the remainder stays in effect.
+This Agreement is the entire agreement regarding the Software and supersedes
+prior discussions on the subject.
+
+---
+*[Attorney notes: confirm jurisdiction/venue; align §4 with the actual Privacy
+Policy; EU/UK users retain statutory decompilation-for-interoperability rights
+notwithstanding §2; consider an export-control clause if distribution warrants.]*
