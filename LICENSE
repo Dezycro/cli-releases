@@ -1,6 +1,6 @@
 # Dezycro CLI — End User License Agreement (DRAFT — attorney review required)
 
-Last updated: [DATE] · Version: [EULA-VERSION]
+Last updated: 2026-07-13 · Version: 1.0
 
 This End User License Agreement ("Agreement") governs your use of the Dezycro
 command-line software, including its bundled components and updates (the
@@ -43,7 +43,7 @@ described in the Telemetry Notice accompanying the Software. The Software does
 not transmit your source code, prompts, or file contents. You may inspect
 pending transmissions (`dezycro metrics --upload-dry-run`) and disable
 telemetry (`DZ_METRICS=0`). Data handling is further governed by our Privacy
-Policy: [URL].
+Policy: https://dezycro.ai/privacy.
 
 ## 5. Updates
 
@@ -73,7 +73,7 @@ MONTHS PRECEDING THE CLAIM.
 
 ## 9. General
 
-This Agreement is governed by the laws of [JURISDICTION], excluding conflict of
+This Agreement is governed by the laws of the State of Delaware, USA, excluding conflict of
 law rules. If any provision is unenforceable, the remainder stays in effect.
 This Agreement is the entire agreement regarding the Software and supersedes
 prior discussions on the subject.
